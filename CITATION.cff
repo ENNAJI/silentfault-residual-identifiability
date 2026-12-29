@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the article."
+title: "Physical residual identifiability of a listen-only digital twin for silent-fault detection in fixed-wing UAV avionics — code and data"
+type: software
+authors:
+  - family-names: "Ennaji"
+    given-names: "Mohamed"
+  - family-names: "Marzouk"
+    given-names: "Firdaous"
+  - family-names: "Badri"
+    given-names: "Abdelmajid"
+  - family-names: "Abouzoul"
+    given-names: "Walid"
+  - family-names: "Badia"
+    given-names: "Mohamed"
+  - family-names: "Merroun"
+    given-names: "Ossama"
+  - family-names: "Sakim"
+    given-names: "Anass"
+  - family-names: "Sobhi"
+    given-names: "Said"
+repository-code: "https://github.com/ENNAJI/silentfault-residual-identifiability"
+license: MIT
+date-released: "2026-12-29"
+preferred-citation:
+  type: article
+  title: "Physical residual identifiability of a listen-only digital twin for silent-fault detection in fixed-wing UAV avionics"
+  journal: "Aerospace Science and Technology"
+  year: 2027
+  authors:
+    - family-names: "Ennaji"
+      given-names: "Mohamed"
+    - family-names: "Marzouk"
+      given-names: "Firdaous"
+    - family-names: "Badri"
+      given-names: "Abdelmajid"
+    - family-names: "Abouzoul"
+      given-names: "Walid"
+    - family-names: "Badia"
+      given-names: "Mohamed"
+    - family-names: "Merroun"
+      given-names: "Ossama"
+    - family-names: "Sakim"
+      given-names: "Anass"
+    - family-names: "Sobhi"
+      given-names: "Said"
