@@ -30,14 +30,15 @@ class _Nominal:
     """Contexte : modèle nominal, sans panne (le jumeau ignore l'état réel de l'avion)."""
 
     def __enter__(self):
-        self.s = (dict(x8.PP), list(x8.PG), x8.STUCK, x8.MOTOR_OFF, x8.EFF_L)
+        self.s = (dict(x8.PP), list(x8.PG), x8.STUCK, x8.MOTOR_OFF, x8.EFF_L, getattr(x8, 'MOTOR_K', 1.0))
         x8.PP.clear()
         x8.PP.update(NOM)
         x8.PG[:] = NOM_G
         x8.STUCK, x8.MOTOR_OFF, x8.EFF_L = None, False, None
+        x8.MOTOR_K = 1.0  # panne partielle : le jumeau garde la poussée nominale
 
     def __exit__(self, *a):
-        pp, pg, x8.STUCK, x8.MOTOR_OFF, x8.EFF_L = self.s
+        pp, pg, x8.STUCK, x8.MOTOR_OFF, x8.EFF_L, x8.MOTOR_K = self.s
         x8.PP.clear()
         x8.PP.update(pp)
         x8.PG[:] = pg
