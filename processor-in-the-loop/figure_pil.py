@@ -1,6 +1,6 @@
 """Figure and table data of the processor-in-the-loop (PIL) measurements of B3-AST, from the raw IoT-LAB results.
 
-Inputs : results/ (exp 467630-467631 Saclay STM32L475, 468100 Grenoble STM32F103, 468138 Grenoble
+Inputs : Validation-IoT-LAB/resultats/ (exp 467630-467631 Saclay STM32L475, 468100 Grenoble STM32F103, 468138 Grenoble
          STM32WL55): resume_rejeu.json of the 44-flight lot, autotest.txt, cache.json, bench.json, synthese_energie.json.
 Outputs: figures_pil/fig_pil.pdf, pil_synthese.json (numbers quoted in the manuscript).
 Usage  : python3 figure_pil.py
@@ -18,13 +18,13 @@ import matplotlib.pyplot as plt  # noqa: E402
 ICI = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(ICI, 'results')
 BOARDS = [
-    dict(cle='L475', nom='STM32L475\nCortex-M4F, 80 MHz', f=80e6, lot='exp467630-467631/st-iotnode-*/lot/resume_rejeu.json',
+    dict(cle='L475', nom='STM32L475\nM4F, 80 MHz', f=80e6, lot='exp467630-467631/st-iotnode-*/lot/resume_rejeu.json',
          autotest='exp467630-467631/st-iotnode-2/autotest.txt', cache='exp467630-467631/st-iotnode-2/cache.json',
          bench='exp467630-467631/st-iotnode-3/bench.json', site='Saclay, exp. 467631'),
-    dict(cle='F103', nom='STM32F103\nCortex-M3, 72 MHz, no FPU', f=72e6, lot='exp468100-complet/m3g/m3-10[01]/lot/resume_rejeu.json',
+    dict(cle='F103', nom='STM32F103\nM3, 72 MHz', f=72e6, lot='exp468100-complet/m3g/m3-10[01]/lot/resume_rejeu.json',
          autotest='exp468100-complet/m3g/m3-100/autotest.txt', cache='exp467630-467631/m3-9/cache.json',
          bench='exp468100-complet/m3g/m3-95/bench.json', site='Grenoble, exp. 468100'),
-    dict(cle='WL55', nom='STM32WL55\nCortex-M4, 48 MHz, no FPU', f=48e6, lot='exp468138-wl55/wl55/nucleo-wl55jc-[12]/lot/resume_rejeu.json',
+    dict(cle='WL55', nom='STM32WL55\nM4, 48 MHz', f=48e6, lot='exp468138-wl55/wl55/nucleo-wl55jc-[12]/lot/resume_rejeu.json',
          autotest='exp468138-wl55/wl55/nucleo-wl55jc-1/autotest.txt', cache='exp468138-wl55/wl55/nucleo-wl55jc-2/cache.json',
          bench='exp468138-wl55/wl55/nucleo-wl55jc-1/bench.json', site='Grenoble, exp. 468138'),
 ]
@@ -72,6 +72,7 @@ axs[0].scatter(x, mx, color='#222222', marker='_', s=300, zorder=3, label='maxim
 axs[0].axhline(2.5, color='#e34948', ls='--', lw=0.9)
 axs[0].text(2.45, 2.42, '2.5 ms step (400 Hz)', ha='right', va='top', fontsize=6.5, color='#e34948')
 axs[0].set_xticks(list(x), [b['nom'] for b in BOARDS], fontsize=6.5)
+axs[0].text(0.03, 0.55, 'F103, WL55:\nno FPU', transform=axs[0].transAxes, ha='left', fontsize=6.5, color='#777777')
 axs[0].set_ylabel('Twin step execution time (ms)')
 axs[0].set_ylim(0, 2.8)
 axs[0].legend(fontsize=6.5, loc='upper left', frameon=False)
@@ -86,6 +87,7 @@ axs[1].bar([i + w / 2 for i in x], off, width=w, color=c, alpha=0.45, hatch='//'
 axs[1].set_xticks(list(x), [b['cle'] for b in BOARDS])
 axs[1].set_ylabel('Mean cycles per step, self-test (×1000)')
 axs[1].set_yscale('log')
+axs[1].set_ylim(3, 400)
 axs[1].legend(fontsize=6.5, loc='upper left', frameon=False)
 axs[1].set_title('(b) Effect of the flash cache (400 self-test steps)', loc='left', fontsize=7.5)
 fig.tight_layout()
