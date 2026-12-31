@@ -1,0 +1,42 @@
+[
+ {
+  "trace": "nofault_rect_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 130912.0,
+  "cycles_p99": 141583,
+  "cycles_max": 141846,
+  "cycles_min": 66261,
+  "us_mediane": 1818.22,
+  "us_max": 1970.08,
+  "charge_pct_pas_2_5ms": 78.8,
+  "alarme_noeud": null,
+  "alarme_ref": null,
+  "dz_max": 2.6702880859375e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "motor_cruise_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 131860.0,
+  "cycles_p99": 141108,
+  "cycles_max": 141586,
+  "cycles_min": 66244,
+  "us_mediane": 1831.39,
+  "us_max": 1966.47,
+  "charge_pct_pas_2_5ms": 78.66,
+  "alarme_noeud": [
+   6304,
+   2
+  ],
+  "alarme_ref": [
+   6304,
+   2
+  ],
+  "dz_max": 0.00018310546875,
+  "z_compares": 19200,
+  "resultat": "OK"
+ }
+]

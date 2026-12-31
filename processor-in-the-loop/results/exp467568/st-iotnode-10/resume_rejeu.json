@@ -1,0 +1,111 @@
+[
+ {
+  "trace": "nofault_rect_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 173.3,
+  "cycles_mediane": 9031.0,
+  "cycles_p99": 9279,
+  "cycles_max": 9279,
+  "cycles_min": 5048,
+  "us_mediane_80MHz": 112.89,
+  "us_max_80MHz": 115.99,
+  "charge_pct_pas_2_5ms": 4.64,
+  "alarme_noeud": null,
+  "alarme_ref": null,
+  "dz_max": 2.6702880859375e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "motor_cruise_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 173.3,
+  "cycles_mediane": 9069.0,
+  "cycles_p99": 9278,
+  "cycles_max": 9296,
+  "cycles_min": 5048,
+  "us_mediane_80MHz": 113.36,
+  "us_max_80MHz": 116.2,
+  "charge_pct_pas_2_5ms": 4.65,
+  "alarme_noeud": [
+   6304,
+   2
+  ],
+  "alarme_ref": [
+   6304,
+   2
+  ],
+  "dz_max": 0.00018310546875,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "jam_cruise_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 173.3,
+  "cycles_mediane": 9057.0,
+  "cycles_p99": 9203,
+  "cycles_max": 9285,
+  "cycles_min": 5048,
+  "us_mediane_80MHz": 113.21,
+  "us_max_80MHz": 116.06,
+  "charge_pct_pas_2_5ms": 4.64,
+  "alarme_noeud": [
+   6149,
+   1
+  ],
+  "alarme_ref": [
+   6149,
+   1
+  ],
+  "dz_max": 0.0001678466796875,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "effloss_turn_INDI",
+  "pas": 12000,
+  "duree_rejeu_s": 173.3,
+  "cycles_mediane": 8924.0,
+  "cycles_p99": 9245,
+  "cycles_max": 9279,
+  "cycles_min": 5048,
+  "us_mediane_80MHz": 111.55,
+  "us_max_80MHz": 115.99,
+  "charge_pct_pas_2_5ms": 4.64,
+  "alarme_noeud": [
+   6109,
+   1
+  ],
+  "alarme_ref": [
+   6109,
+   1
+  ],
+  "dz_max": 3.4332275390625e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "motor_doublet_INDI",
+  "pas": 12000,
+  "duree_rejeu_s": 173.4,
+  "cycles_mediane": 8964.0,
+  "cycles_p99": 9243,
+  "cycles_max": 9295,
+  "cycles_min": 5048,
+  "us_mediane_80MHz": 112.05,
+  "us_max_80MHz": 116.19,
+  "charge_pct_pas_2_5ms": 4.65,
+  "alarme_noeud": [
+   6297,
+   2
+  ],
+  "alarme_ref": [
+   6297,
+   2
+  ],
+  "dz_max": 0.0001678466796875,
+  "z_compares": 19200,
+  "resultat": "OK"
+ }
+]

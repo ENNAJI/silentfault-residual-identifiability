@@ -1,0 +1,5 @@
+{
+ "cache_on": "AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=45155 cycles_max=46290",
+ "cache_off": "AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=72503 cycles_max=74656",
+ "cache_on_2": "AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=45155 cycles_max=46290"
+}

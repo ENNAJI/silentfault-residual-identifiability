@@ -1,0 +1,73 @@
+{
+ "L475": {
+  "site": "Saclay, exp. 467631",
+  "f_MHz": 80.0,
+  "vols": 22,
+  "equivalents": 22,
+  "pas": 262502,
+  "dz_max": 0.000640869140625,
+  "cycles_mediane": 9033.5,
+  "cycles_p99": 9281,
+  "cycles_max": 9286,
+  "us_mediane": 112.91875,
+  "us_max": 116.075,
+  "charge_max_pct": 4.643,
+  "autotest_err_rel": 2.37e-07,
+  "autotest_cycles": 5245.0,
+  "cache_on": 5245.0,
+  "cache_off": 7094.0,
+  "occupation_400Hz_pct": 2.62
+ },
+ "F103": {
+  "site": "Grenoble, exp. 468100",
+  "f_MHz": 72.0,
+  "vols": 44,
+  "equivalents": 44,
+  "pas": 520939,
+  "dz_max": 0.000640869140625,
+  "cycles_mediane": 131156.75,
+  "cycles_p99": 141656,
+  "cycles_max": 141997,
+  "us_mediane": 1821.6215277777776,
+  "us_max": 1972.1805555555557,
+  "charge_max_pct": 78.88722222222222,
+  "autotest_err_rel": 2.37e-07,
+  "autotest_cycles": 70915.0,
+  "cache_on": 70915.0,
+  "cache_off": 101417.0,
+  "occupation_400Hz_pct": 39.39,
+  "energie_jumeau_continu": {
+   "dE_pas_uJ_moy": 62.694515920898624,
+   "min": 62.055797657855216,
+   "max": 63.56114346066809,
+   "dP_mW_moy": 63.514769170863715,
+   "cartes": 4
+  },
+  "energie_agent_400Hz": {
+   "dE_pas_uJ_moy": 64.31865691465786,
+   "min": 63.34251582215283,
+   "max": 65.27487833174021,
+   "dP_mW_moy": 25.727462765863145,
+   "cartes": 4
+  }
+ },
+ "WL55": {
+  "site": "Grenoble, exp. 468138",
+  "f_MHz": 48.0,
+  "vols": 44,
+  "equivalents": 44,
+  "pas": 520939,
+  "dz_max": 0.000640869140625,
+  "cycles_mediane": 85805.5,
+  "cycles_p99": 90354,
+  "cycles_max": 91164,
+  "us_mediane": 1787.6145833333333,
+  "us_max": 1899.25,
+  "charge_max_pct": 75.97,
+  "autotest_err_rel": 2.37e-07,
+  "autotest_cycles": 45330.0,
+  "cache_on": 45330.0,
+  "cache_off": 71991.0,
+  "occupation_400Hz_pct": 37.79
+ }
+}

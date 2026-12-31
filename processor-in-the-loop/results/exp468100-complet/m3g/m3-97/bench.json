@@ -1,0 +1,44 @@
+[
+ {
+  "mode": 2,
+  "secondes": 60,
+  "debut_utc": 1798733961.1065521,
+  "fin_utc": 1798734021.1159844,
+  "ligne": "BENCH END mode=2 secondes=60 pas=0 cycles_moy=0 occupation=0.0000"
+ },
+ {
+  "mode": 0,
+  "secondes": 60,
+  "debut_utc": 1798734024.1238682,
+  "fin_utc": 1798734084.1235821,
+  "ligne": "BENCH END mode=0 secondes=60 pas=60785 cycles_moy=70965 occupation=1.0000"
+ },
+ {
+  "mode": 2,
+  "secondes": 60,
+  "debut_utc": 1798734087.1411433,
+  "fin_utc": 1798734147.13476,
+  "ligne": "BENCH END mode=2 secondes=60 pas=0 cycles_moy=0 occupation=0.0000"
+ },
+ {
+  "mode": 3,
+  "secondes": 60,
+  "debut_utc": 1798734150.1423357,
+  "fin_utc": 1798734210.1436014,
+  "ligne": "BENCH END mode=3 secondes=60 pas=24000 cycles_moy=70902 occupation=0.3939"
+ },
+ {
+  "mode": 1,
+  "secondes": 60,
+  "debut_utc": 1798734213.159544,
+  "fin_utc": 1798734273.1532273,
+  "ligne": "BENCH END mode=1 secondes=60 pas=177801 cycles_moy=24191 occupation=1.0000"
+ },
+ {
+  "mode": 2,
+  "secondes": 60,
+  "debut_utc": 1798734276.1608634,
+  "fin_utc": 1798734336.1546493,
+  "ligne": "BENCH END mode=2 secondes=60 pas=0 cycles_moy=0 occupation=0.0000"
+ }
+]

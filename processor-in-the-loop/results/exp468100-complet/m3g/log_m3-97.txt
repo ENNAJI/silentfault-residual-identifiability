@@ -1,0 +1,26 @@
+PIL fw 2.0 STM32F103 Cortex-M3 no FPU (iotlab-m3) sysclk=72000000 Hz baud=500000 sizeof(twin_t)=2756 sizeof(att_t)=100 autotest_n=400 rx_overrun=0 opt=-O2
+AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=70915 cycles_max=72914
+{"trace": "att_PID_doublet", "loi": "PID", "pas": 12000, "cycles_mediane": 10414.0, "cycles_p99": 10454, "cycles_max": 10474, "us_max": 145.47, "du_max_rad": 2.5331974029541016e-07, "resultat": "OK"}
+{"trace": "att_INDI_doublet", "loi": "INDI", "pas": 12000, "cycles_mediane": 26000.0, "cycles_p99": 26085, "cycles_max": 26207, "us_max": 363.99, "du_max_rad": 1.0281801223754883e-06, "resultat": "OK"}
+{"trace": "att_INDISM_doublet", "loi": "INDI-SM", "pas": 12000, "cycles_mediane": 28049.0, "cycles_p99": 28283, "cycles_max": 28335, "us_max": 393.54, "du_max_rad": 2.026837319135666e-05, "resultat": "OK"}
+{"trace": "att_INDI_rect_gusts", "loi": "INDI", "pas": 12000, "cycles_mediane": 25353.0, "cycles_p99": 26049, "cycles_max": 26095, "us_max": 362.43, "du_max_rad": 2.7194619178771973e-07, "resultat": "OK"}
+{"trace": "nofault_rect_PID", "pas": 12000, "duree_rejeu_s": 24.2, "cycles_mediane": 130906.5, "cycles_p99": 141594, "cycles_max": 141855, "cycles_min": 66261, "us_mediane": 1818.15, "us_max": 1970.21, "charge_pct_pas_2_5ms": 78.81, "alarme_noeud": null, "alarme_ref": null, "dz_max": 2.6702880859375e-05, "z_compares": 19200, "resultat": "OK"}
+{"trace": "motor_cruise_PID", "pas": 12000, "duree_rejeu_s": 24.2, "cycles_mediane": 131863.0, "cycles_p99": 141114, "cycles_max": 141586, "cycles_min": 66244, "us_mediane": 1831.43, "us_max": 1966.47, "charge_pct_pas_2_5ms": 78.66, "alarme_noeud": [6304, 2], "alarme_ref": [6304, 2], "dz_max": 0.00018310546875, "z_compares": 19200, "resultat": "OK"}
+cache_on AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=70915 cycles_max=72914
+cache_off AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=101417 cycles_max=104317
+cache_on_2 AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=70915 cycles_max=72914
+Traceback (most recent call last):
+  File "/senslab/users/ennaji/twin-pil/rejeu.py", line 221, in <module>
+    main()
+    ~~~~^^
+  File "/senslab/users/ennaji/twin-pil/rejeu.py", line 181, in main
+    nd = Noeud(a.noeud, a.port)
+  File "/senslab/users/ennaji/twin-pil/rejeu.py", line 23, in __init__
+    self.s = socket.create_connection((host, port), timeout=timeout)
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.13/socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused

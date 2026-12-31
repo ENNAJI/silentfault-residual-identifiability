@@ -1,0 +1,19 @@
+m3-95: décalage OML-frontal +111.50 s ; repos WFI 47.40 mW (fenêtres [np.float64(47.39), np.float64(47.39), np.float64(47.4)])
+  jumeau continu     P=110.62 mW  dP=+63.22 mW  E/pas=109.2 µJ  dE/pas=62.41 µJ
+  agent réel 400 Hz  P=73.30 mW  dP=+25.90 mW  E/pas=183.2 µJ  dE/pas=64.76 µJ
+  INDI continu       P=110.09 mW  dP=+62.69 mW  E/pas=37.2 µJ  dE/pas=21.16 µJ
+m3-97: décalage OML-frontal +110.00 s ; repos WFI 47.25 mW (fenêtres [np.float64(47.26), np.float64(47.26), np.float64(47.24)])
+  jumeau continu     P=110.12 mW  dP=+62.87 mW  E/pas=108.7 µJ  dE/pas=62.06 µJ
+  agent réel 400 Hz  P=72.81 mW  dP=+25.56 mW  E/pas=182.0 µJ  dE/pas=63.90 µJ
+  INDI continu       P=109.72 mW  dP=+62.47 mW  E/pas=37.0 µJ  dE/pas=21.08 µJ
+m3-100: décalage OML-frontal +110.75 s ; repos WFI 48.35 mW (fenêtres [np.float64(48.35), np.float64(48.34), np.float64(48.34)])
+  jumeau continu     P=112.74 mW  dP=+64.39 mW  E/pas=111.3 µJ  dE/pas=63.56 µJ
+  agent réel 400 Hz  P=74.46 mW  dP=+26.11 mW  E/pas=186.1 µJ  dE/pas=65.27 µJ
+  INDI continu       P=112.39 mW  dP=+64.04 mW  E/pas=37.9 µJ  dE/pas=21.61 µJ
+m3-101: décalage OML-frontal +109.25 s ; repos WFI 46.17 mW (fenêtres [np.float64(46.17), np.float64(46.17), np.float64(46.17)])
+  jumeau continu     P=109.74 mW  dP=+63.58 mW  E/pas=108.3 µJ  dE/pas=62.75 µJ
+  agent réel 400 Hz  P=71.50 mW  dP=+25.34 mW  E/pas=178.8 µJ  dE/pas=63.34 µJ
+  INDI continu       P=109.17 mW  dP=+63.00 mW  E/pas=36.8 µJ  dE/pas=21.26 µJ
+jumeau continu     dP=63.51 mW [62.87, 64.39]  dE/pas=62.69 µJ [62.06, 63.56]
+INDI continu       dP=63.05 mW [62.47, 64.04]  dE/pas=21.28 µJ [21.08, 21.61]
+agent réel 400 Hz  dP=25.73 mW [25.34, 26.11]  dE/pas=64.32 µJ [63.34, 65.27]

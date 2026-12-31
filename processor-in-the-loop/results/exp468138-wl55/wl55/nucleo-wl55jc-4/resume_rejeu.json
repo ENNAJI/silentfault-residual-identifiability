@@ -1,0 +1,25 @@
+[
+ {
+  "trace": "motor_cruise_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 86.6,
+  "cycles_mediane": 86189.0,
+  "cycles_p99": 88802,
+  "cycles_max": 89006,
+  "cycles_min": 40740,
+  "us_mediane": 1795.6,
+  "us_max": 1854.29,
+  "charge_pct_pas_2_5ms": 74.17,
+  "alarme_noeud": [
+   6304,
+   2
+  ],
+  "alarme_ref": [
+   6304,
+   2
+  ],
+  "dz_max": 0.00018310546875,
+  "z_compares": 19200,
+  "resultat": "OK"
+ }
+]

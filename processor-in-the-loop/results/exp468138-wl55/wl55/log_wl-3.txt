@@ -1,0 +1,10 @@
+PIL fw 2.0 STM32WL55 Cortex-M4 no FPU (nucleo-wl55jc) sysclk=48000000 Hz baud=115200 sizeof(twin_t)=2756 sizeof(att_t)=100 autotest_n=400 rx_overrun=0 opt=-O0
+AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=56243 cycles_max=57928
+{"trace": "att_PID_doublet", "loi": "PID", "pas": 12000, "cycles_mediane": 9127.0, "cycles_p99": 9219, "cycles_max": 9232, "us_max": 192.33, "du_max_rad": 2.5331974029541016e-07, "resultat": "OK"}
+{"trace": "att_INDI_doublet", "loi": "INDI", "pas": 12000, "cycles_mediane": 20236.0, "cycles_p99": 20385, "cycles_max": 20477, "us_max": 426.6, "du_max_rad": 1.0281801223754883e-06, "resultat": "OK"}
+{"trace": "att_INDISM_doublet", "loi": "INDI-SM", "pas": 12000, "cycles_mediane": 22211.0, "cycles_p99": 22376, "cycles_max": 22433, "us_max": 467.35, "du_max_rad": 2.026837319135666e-05, "resultat": "OK"}
+{"trace": "att_INDI_rect_gusts", "loi": "INDI", "pas": 12000, "cycles_mediane": 19966.0, "cycles_p99": 20360, "cycles_max": 20420, "us_max": 425.42, "du_max_rad": 2.7194619178771973e-07, "resultat": "OK"}
+{"trace": "motor_cruise_PID", "pas": 12000, "duree_rejeu_s": 86.6, "cycles_mediane": 116070.5, "cycles_p99": 119030, "cycles_max": 119708, "cycles_min": 51317, "us_mediane": 2418.14, "us_max": 2493.92, "charge_pct_pas_2_5ms": 99.76, "alarme_noeud": [6304, 2], "alarme_ref": [6304, 2], "dz_max": 0.00018310546875, "z_compares": 19200, "resultat": "OK"}
+cache_on AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=56242 cycles_max=57928
+cache_off AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=87171 cycles_max=89762
+cache_on_2 AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=56234 cycles_max=57919

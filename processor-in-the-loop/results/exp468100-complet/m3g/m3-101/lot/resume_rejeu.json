@@ -1,0 +1,484 @@
+[
+ {
+  "trace": "T1_circle_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 24.3,
+  "cycles_mediane": 132122.0,
+  "cycles_p99": 141635,
+  "cycles_max": 141900,
+  "cycles_min": 66261,
+  "us_mediane": 1835.03,
+  "us_max": 1970.83,
+  "charge_pct_pas_2_5ms": 78.83,
+  "alarme_noeud": null,
+  "alarme_ref": null,
+  "dz_max": 2.35140323638916e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T1_climbturn_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 132039.0,
+  "cycles_p99": 141630,
+  "cycles_max": 141968,
+  "cycles_min": 66261,
+  "us_mediane": 1833.88,
+  "us_max": 1971.78,
+  "charge_pct_pas_2_5ms": 78.87,
+  "alarme_noeud": null,
+  "alarme_ref": null,
+  "dz_max": 3.2901763916015625e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T1_doublet_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 131920.0,
+  "cycles_p99": 141592,
+  "cycles_max": 141818,
+  "cycles_min": 66261,
+  "us_mediane": 1832.22,
+  "us_max": 1969.69,
+  "charge_pct_pas_2_5ms": 78.79,
+  "alarme_noeud": null,
+  "alarme_ref": null,
+  "dz_max": 4.6253204345703125e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T1_rectangle_PID",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 130915.5,
+  "cycles_p99": 141595,
+  "cycles_max": 141805,
+  "cycles_min": 66261,
+  "us_mediane": 1818.27,
+  "us_max": 1969.51,
+  "charge_pct_pas_2_5ms": 78.78,
+  "alarme_noeud": null,
+  "alarme_ref": null,
+  "dz_max": 2.6702880859375e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_EFFLOSS_cruise_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 129918.5,
+  "cycles_p99": 141142,
+  "cycles_max": 141708,
+  "cycles_min": 66244,
+  "us_mediane": 1804.42,
+  "us_max": 1968.17,
+  "charge_pct_pas_2_5ms": 78.73,
+  "alarme_noeud": [
+   6099,
+   1
+  ],
+  "alarme_ref": [
+   6099,
+   1
+  ],
+  "dz_max": 3.4332275390625e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_EFFLOSS_cruise_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 131372.0,
+  "cycles_p99": 140647,
+  "cycles_max": 141659,
+  "cycles_min": 66291,
+  "us_mediane": 1824.61,
+  "us_max": 1967.49,
+  "charge_pct_pas_2_5ms": 78.7,
+  "alarme_noeud": [
+   6093,
+   1
+  ],
+  "alarme_ref": [
+   6093,
+   1
+  ],
+  "dz_max": 4.57763671875e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_EFFLOSS_doublet_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 129646.0,
+  "cycles_p99": 140885,
+  "cycles_max": 141528,
+  "cycles_min": 66244,
+  "us_mediane": 1800.64,
+  "us_max": 1965.67,
+  "charge_pct_pas_2_5ms": 78.63,
+  "alarme_noeud": [
+   6108,
+   1
+  ],
+  "alarme_ref": [
+   6108,
+   1
+  ],
+  "dz_max": 6.103515625e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_EFFLOSS_doublet_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 130205.5,
+  "cycles_p99": 140991,
+  "cycles_max": 141405,
+  "cycles_min": 66291,
+  "us_mediane": 1808.41,
+  "us_max": 1963.96,
+  "charge_pct_pas_2_5ms": 78.56,
+  "alarme_noeud": [
+   6181,
+   1
+  ],
+  "alarme_ref": [
+   6181,
+   1
+  ],
+  "dz_max": 0.0001373291015625,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_EFFLOSS_turn_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 129914.5,
+  "cycles_p99": 141299,
+  "cycles_max": 141709,
+  "cycles_min": 66244,
+  "us_mediane": 1804.37,
+  "us_max": 1968.18,
+  "charge_pct_pas_2_5ms": 78.73,
+  "alarme_noeud": [
+   6109,
+   1
+  ],
+  "alarme_ref": [
+   6109,
+   1
+  ],
+  "dz_max": 3.4332275390625e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_EFFLOSS_turn_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 130772.5,
+  "cycles_p99": 141137,
+  "cycles_max": 141528,
+  "cycles_min": 66291,
+  "us_mediane": 1816.28,
+  "us_max": 1965.67,
+  "charge_pct_pas_2_5ms": 78.63,
+  "alarme_noeud": [
+   6099,
+   1
+  ],
+  "alarme_ref": [
+   6099,
+   1
+  ],
+  "dz_max": 4.9591064453125e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_ELEVON_cruise_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 129687.5,
+  "cycles_p99": 139945,
+  "cycles_max": 141754,
+  "cycles_min": 66244,
+  "us_mediane": 1801.22,
+  "us_max": 1968.81,
+  "charge_pct_pas_2_5ms": 78.75,
+  "alarme_noeud": [
+   6347,
+   1
+  ],
+  "alarme_ref": [
+   6347,
+   1
+  ],
+  "dz_max": 0.00018310546875,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_ELEVON_cruise_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 131797.0,
+  "cycles_p99": 139879,
+  "cycles_max": 141858,
+  "cycles_min": 66291,
+  "us_mediane": 1830.51,
+  "us_max": 1970.25,
+  "charge_pct_pas_2_5ms": 78.81,
+  "alarme_noeud": [
+   6292,
+   1
+  ],
+  "alarme_ref": [
+   6292,
+   1
+  ],
+  "dz_max": 0.000244140625,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_ELEVON_doublet_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 129369.0,
+  "cycles_p99": 139636,
+  "cycles_max": 140854,
+  "cycles_min": 66249,
+  "us_mediane": 1796.79,
+  "us_max": 1956.31,
+  "charge_pct_pas_2_5ms": 78.25,
+  "alarme_noeud": [
+   6079,
+   1
+  ],
+  "alarme_ref": [
+   6079,
+   1
+  ],
+  "dz_max": 0.000274658203125,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_ELEVON_doublet_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 129608.5,
+  "cycles_p99": 141009,
+  "cycles_max": 141498,
+  "cycles_min": 66291,
+  "us_mediane": 1800.12,
+  "us_max": 1965.25,
+  "charge_pct_pas_2_5ms": 78.61,
+  "alarme_noeud": [
+   6129,
+   1
+  ],
+  "alarme_ref": [
+   6129,
+   1
+  ],
+  "dz_max": 0.0001068115234375,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_ELEVON_turn_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 129716.5,
+  "cycles_p99": 141217,
+  "cycles_max": 141829,
+  "cycles_min": 66244,
+  "us_mediane": 1801.62,
+  "us_max": 1969.85,
+  "charge_pct_pas_2_5ms": 78.79,
+  "alarme_noeud": [
+   6379,
+   1
+  ],
+  "alarme_ref": [
+   6379,
+   1
+  ],
+  "dz_max": 0.0001068115234375,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_ELEVON_turn_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.1,
+  "cycles_mediane": 131827.5,
+  "cycles_p99": 139862,
+  "cycles_max": 141780,
+  "cycles_min": 66291,
+  "us_mediane": 1830.94,
+  "us_max": 1969.17,
+  "charge_pct_pas_2_5ms": 78.77,
+  "alarme_noeud": [
+   6182,
+   1
+  ],
+  "alarme_ref": [
+   6182,
+   1
+  ],
+  "dz_max": 0.00042724609375,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_MOTOR_cruise_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 131924.5,
+  "cycles_p99": 141295,
+  "cycles_max": 141742,
+  "cycles_min": 66244,
+  "us_mediane": 1832.28,
+  "us_max": 1968.64,
+  "charge_pct_pas_2_5ms": 78.75,
+  "alarme_noeud": [
+   6677,
+   2
+  ],
+  "alarme_ref": [
+   6677,
+   2
+  ],
+  "dz_max": 0.0001068115234375,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_MOTOR_cruise_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 131921.0,
+  "cycles_p99": 141278,
+  "cycles_max": 141798,
+  "cycles_min": 66291,
+  "us_mediane": 1832.24,
+  "us_max": 1969.42,
+  "charge_pct_pas_2_5ms": 78.78,
+  "alarme_noeud": [
+   6671,
+   2
+  ],
+  "alarme_ref": [
+   6671,
+   2
+  ],
+  "dz_max": 6.103515625e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_MOTOR_doublet_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 130951.5,
+  "cycles_p99": 141332,
+  "cycles_max": 141761,
+  "cycles_min": 66244,
+  "us_mediane": 1818.77,
+  "us_max": 1968.9,
+  "charge_pct_pas_2_5ms": 78.76,
+  "alarme_noeud": [
+   7601,
+   2
+  ],
+  "alarme_ref": [
+   7601,
+   2
+  ],
+  "dz_max": 5.1856040954589844e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_MOTOR_doublet_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 131056.0,
+  "cycles_p99": 141283,
+  "cycles_max": 141677,
+  "cycles_min": 66291,
+  "us_mediane": 1820.22,
+  "us_max": 1967.74,
+  "charge_pct_pas_2_5ms": 78.71,
+  "alarme_noeud": [
+   7363,
+   2
+  ],
+  "alarme_ref": [
+   7363,
+   2
+  ],
+  "dz_max": 9.1552734375e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_MOTOR_turn_INDI_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 131911.5,
+  "cycles_p99": 141346,
+  "cycles_max": 141866,
+  "cycles_min": 66244,
+  "us_mediane": 1832.1,
+  "us_max": 1970.36,
+  "charge_pct_pas_2_5ms": 78.81,
+  "alarme_noeud": [
+   6683,
+   2
+  ],
+  "alarme_ref": [
+   6683,
+   2
+  ],
+  "dz_max": 9.918212890625e-05,
+  "z_compares": 19200,
+  "resultat": "OK"
+ },
+ {
+  "trace": "T2_MOTOR_turn_PID_14001",
+  "pas": 12000,
+  "duree_rejeu_s": 24.2,
+  "cycles_mediane": 131860.0,
+  "cycles_p99": 141235,
+  "cycles_max": 141791,
+  "cycles_min": 66291,
+  "us_mediane": 1831.39,
+  "us_max": 1969.32,
+  "charge_pct_pas_2_5ms": 78.77,
+  "alarme_noeud": [
+   6676,
+   2
+  ],
+  "alarme_ref": [
+   6676,
+   2
+  ],
+  "dz_max": 0.000152587890625,
+  "z_compares": 19200,
+  "resultat": "OK"
+ }
+]

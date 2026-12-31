@@ -1,0 +1,1 @@
+PIL fw 2.0 STM32F103 Cortex-M3 no FPU (iotlab-m3) sysclk=72000000 Hz baud=500000 sizeof(twin_t)=2756 sizeof(att_t)=100 autotest_n=400 rx_overrun=0 opt=-O2

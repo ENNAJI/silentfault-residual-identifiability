@@ -1,0 +1,19 @@
+[
+ {
+  "trace": "motor_cruise_PID",
+  "pas": 2000,
+  "duree_rejeu_s": 28.9,
+  "cycles_mediane": 5177.0,
+  "cycles_p99": 5192,
+  "cycles_max": 5210,
+  "cycles_min": 5048,
+  "us_mediane_80MHz": 64.71,
+  "us_max_80MHz": 65.12,
+  "charge_pct_pas_2_5ms": 2.6,
+  "alarme_noeud": null,
+  "alarme_ref": null,
+  "dz_max": null,
+  "z_compares": 0,
+  "resultat": "OK"
+ }
+]

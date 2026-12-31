@@ -1,0 +1,7 @@
+PIL fw 2.0 STM32L475 Cortex-M4F (st-iotnode) sysclk=80000000 Hz baud=115200 sizeof(twin_t)=2756 sizeof(att_t)=100 autotest_n=400 rx_overrun=0 opt=-O3
+AUTOTEST PASS n=400 hors_tol=0 err_rel_max=2.370e-07 libm_err=0.000e+00 cycles_moy=5223 cycles_max=5261
+{"trace": "att_PID_doublet", "loi": "PID", "pas": 12000, "cycles_mediane": 1091.0, "cycles_p99": 1096, "cycles_max": 1096, "us_max": 13.7, "du_max_rad": 2.5331974029541016e-07, "resultat": "OK"}
+{"trace": "att_INDI_doublet", "loi": "INDI", "pas": 12000, "cycles_mediane": 1587.0, "cycles_p99": 1589, "cycles_max": 1593, "us_max": 19.91, "du_max_rad": 1.0281801223754883e-06, "resultat": "OK"}
+{"trace": "att_INDISM_doublet", "loi": "INDI-SM", "pas": 12000, "cycles_mediane": 1788.0, "cycles_p99": 1800, "cycles_max": 1818, "us_max": 22.73, "du_max_rad": 2.026837319135666e-05, "resultat": "OK"}
+{"trace": "att_INDI_rect_gusts", "loi": "INDI", "pas": 12000, "cycles_mediane": 1587.0, "cycles_p99": 1587, "cycles_max": 1587, "us_max": 19.84, "du_max_rad": 2.7194619178771973e-07, "resultat": "OK"}
+{"trace": "motor_cruise_PID", "pas": 12000, "duree_rejeu_s": 173.3, "cycles_mediane": 8996.0, "cycles_p99": 9241, "cycles_max": 9262, "cycles_min": 5015, "us_mediane": 112.45, "us_max": 115.77, "charge_pct_pas_2_5ms": 4.63, "alarme_noeud": [6304, 2], "alarme_ref": [6304, 2], "dz_max": 0.00018310546875, "z_compares": 19200, "resultat": "OK"}

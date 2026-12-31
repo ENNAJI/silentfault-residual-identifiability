@@ -1,0 +1,46 @@
+[
+ {
+  "trace": "att_PID_doublet",
+  "loi": "PID",
+  "pas": 12000,
+  "cycles_mediane": 6721.0,
+  "cycles_p99": 6785,
+  "cycles_max": 6819,
+  "us_max": 142.06,
+  "du_max_rad": 2.5331974029541016e-07,
+  "resultat": "OK"
+ },
+ {
+  "trace": "att_INDI_doublet",
+  "loi": "INDI",
+  "pas": 12000,
+  "cycles_mediane": 15665.0,
+  "cycles_p99": 15770,
+  "cycles_max": 15877,
+  "us_max": 330.77,
+  "du_max_rad": 1.0281801223754883e-06,
+  "resultat": "OK"
+ },
+ {
+  "trace": "att_INDISM_doublet",
+  "loi": "INDI-SM",
+  "pas": 12000,
+  "cycles_mediane": 17130.0,
+  "cycles_p99": 17305,
+  "cycles_max": 17403,
+  "us_max": 362.56,
+  "du_max_rad": 2.026837319135666e-05,
+  "resultat": "OK"
+ },
+ {
+  "trace": "att_INDI_rect_gusts",
+  "loi": "INDI",
+  "pas": 12000,
+  "cycles_mediane": 15350.0,
+  "cycles_p99": 15755,
+  "cycles_max": 15853,
+  "us_max": 330.27,
+  "du_max_rad": 2.7194619178771973e-07,
+  "resultat": "OK"
+ }
+]

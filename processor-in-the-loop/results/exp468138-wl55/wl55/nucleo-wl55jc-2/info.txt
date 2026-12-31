@@ -1,0 +1,1 @@
+PIL fw 2.0 STM32WL55 Cortex-M4 no FPU (nucleo-wl55jc) sysclk=48000000 Hz baud=115200 sizeof(twin_t)=2756 sizeof(att_t)=100 autotest_n=400 rx_overrun=0 opt=-O2
