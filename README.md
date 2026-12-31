@@ -8,7 +8,7 @@ Code, raw results and figures of the article
 
 Identifiability of silent faults from physical residuals: false-alarm bound (T1), detection (T2), independent plant (I1, I2) and the campaigns B3I1 (air-data ablation), B3I2 (minimum detectable amplitude), B3I3 (turbulence) and B3I4 (intermittent and simultaneous faults).
 
-All results are from simulation. No hardware or flight data were produced for this article.
+Simulation results, plus a processor-in-the-loop replay of the twin on three microcontrollers of the FIT IoT-LAB testbed (STM32L475, STM32F103, STM32WL55). No flight data were produced for this article.
 
 ## Contents
 
@@ -17,6 +17,7 @@ All results are from simulation. No hardware or flight data were produced for th
 | `simulator/` | six-degree-of-freedom simulator, control laws, timing models, digital-twin monitor and campaign scripts (`X1-c/`) |
 | `results/` | raw results of the campaigns (CSV, JSON, NPZ) |
 | `figures/` | figures of the article (PDF) |
+| `processor-in-the-loop/` | single-precision firmware of the twin, replay tools and raw IoT-LAB results (Section 3.4, Table 10, Figure 7; see its README) |
 
 ## Requirements and use
 
