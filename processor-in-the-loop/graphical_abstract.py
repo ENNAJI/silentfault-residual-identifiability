@@ -14,14 +14,14 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 P = json.load(open(os.path.join(ICI, 'pil_synthese.json')))
 C1, C2, C3, RED, INK, MUTED, BG = '#2a78d6', '#eb6834', '#1baf7a', '#e34948', '#222222', '#777777', '#f4f6f9'
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10})
-fig = plt.figure(figsize=(10, 4), dpi=300)
+fig = plt.figure(figsize=(10, 4), dpi=300, facecolor='white')
 
 # ---------------------------------------------------------------- (1) architecture
 ax = fig.add_axes([0.01, 0.04, 0.34, 0.86])
 ax.set_xlim(0, 10); ax.set_ylim(0, 10); ax.axis('off')
-ax.set_title('1. A silent fault leaves every heartbeat valid', loc='left', fontsize=11, fontweight='bold', color=INK)
+ax.set_title('1. Silent faults keep heartbeats valid', loc='left', fontsize=10.5, fontweight='bold', color=INK)
 ax.plot([0.5, 9.5], [5.2, 5.2], color=INK, lw=3)
-ax.text(9.5, 5.6, 'CAN-FD bus', ha='right', fontsize=8, color=MUTED)
+ax.text(4.7, 5.55, 'CAN-FD bus', ha='center', fontsize=8, color=MUTED)
 for i, (lab, x) in enumerate((('A1\nattitude', 1.4), ('A3\nnavigation', 3.6), ('A6\nsupervisor', 5.8))):
     ax.add_patch(FancyBboxPatch((x - 0.9, 6.3), 1.8, 1.7, boxstyle='round,pad=0.05', fc=BG, ec=MUTED))
     ax.text(x, 7.15, lab, ha='center', va='center', fontsize=8)
@@ -56,7 +56,7 @@ ax.set_ylim(0, 118); ax.set_yticks([0, 50, 100], ['0', '50', '100 %'], fontsize=
 ax.legend(fontsize=7.5, loc='upper right', frameon=False, ncol=2, bbox_to_anchor=(1.02, 1.13))
 for s in ('top', 'right'):
     ax.spines[s].set_visible(False)
-fig.text(0.405, 0.905, '2. Identifiability is fault-dependent', fontsize=11, fontweight='bold', color=INK)
+fig.text(0.405, 0.905, '2. Fault-dependent identifiability', fontsize=10.5, fontweight='bold', color=INK)
 fig.text(0.405, 0.05, 'False alarms in 160 fault-free flights: 0;\n7 / 15 with an independent plant (σ 0.1 / 0.2)',
          fontsize=7.5, color=INK)
 
@@ -74,10 +74,10 @@ ax.set_ylim(0, 2.9); ax.set_ylabel('Worst twin step (ms)', fontsize=8)
 for s in ('top', 'right'):
     ax.spines[s].set_visible(False)
 n = sum(P[k]['vols'] for k in P)
-fig.text(0.715, 0.905, '3. Same alarms on microcontrollers', fontsize=11, fontweight='bold', color=INK)
+fig.text(0.715, 0.905, '3. Same alarms on real MCUs', fontsize=10.5, fontweight='bold', color=INK)
 fig.text(0.735, 0.05, f'{n}/{n} replays reproduce the reference\nalarms (FIT IoT-LAB); green: FPU', fontsize=7.5, color=INK)
 
 os.makedirs(os.path.join(ICI, 'figures_pil'), exist_ok=True)
 fig.savefig(os.path.join(ICI, 'figures_pil', 'graphical_abstract.pdf'))
-fig.savefig(os.path.join(ICI, 'figures_pil', 'graphical_abstract.png'), dpi=300)
+fig.savefig(os.path.join(ICI, 'figures_pil', 'graphical_abstract.png'), dpi=300, facecolor='white')
 print('ok', n)
