@@ -23,7 +23,8 @@ NOM = dict(P)
 NOM_G = [x8.G1, x8.G2, x8.G3, x8.G4, x8.G5, x8.G6, x8.G7, x8.G8]
 
 
-# campagnes B3-I1 : 'full' (Pitot + incidence reconstruite, défaut publié), 'pitot' (Pitot seul), 'none' (aucune donnée air)
+# campagnes B3-I1 : 'full' (Pitot + incidence reconstruite, défaut publié), 'pitot' (Pitot seul), 'none' (aucune donnée air) ;
+# B3-AST : 'beta_zero' et 'beta_ay' (incidence reconstruite, dérapage sans l'état vrai : nul, ou depuis l'accéléromètre latéral)
 AIRDATA = 'full'
 
 class _Nominal:
@@ -105,6 +106,12 @@ class Twin:
         al_h, be_h = sat(al_h, -0.3, 0.3), sat(be_h, -0.3, 0.3)
         if AIRDATA in ('pitot', 'none'):  # ablation : incidence de trim, dérapage nul (pas de reconstruction)
             al_h, be_h = self.al_trim, 0.0
+        elif AIRDATA == 'beta_zero':  # B3-AST : dérapage par capteurs seuls, hypothèse de vol symétrique
+            be_h = 0.0
+        elif AIRDATA == 'beta_ay':    # B3-AST : dérapage inversé depuis l'accéléromètre latéral (coefficients nominaux)
+            bV = P['b'] / (2 * Va_m)
+            be_h = sat((P['m'] * ay_meas / qS - P['CY0'] - P['CYp'] * bV * gyro[0] - P['CYr'] * bV * gyro[2]
+                        - P['CYda'] * da_m) / P['CYb'], -0.3, 0.3)
         rel = (Va_m * math.cos(al_h) * math.cos(be_h), Va_m * math.sin(be_h), Va_m * math.sin(al_h) * math.cos(be_h))
         wind_b = (x[3] - rel[0], x[4] - rel[1], x[5] - rel[2])
         xe = list(x)

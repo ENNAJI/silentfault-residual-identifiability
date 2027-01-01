@@ -74,8 +74,8 @@ ax.set_ylim(0, 2.9); ax.set_ylabel('Worst twin step (ms)', fontsize=8)
 for s in ('top', 'right'):
     ax.spines[s].set_visible(False)
 n = sum(P[k]['vols'] for k in P)
-fig.text(0.715, 0.905, '3. Same alarms on real MCUs', fontsize=10.5, fontweight='bold', color=INK)
-fig.text(0.735, 0.05, f'{n}/{n} replays reproduce the reference\nalarms (FIT IoT-LAB); green: FPU', fontsize=7.5, color=INK)
+fig.text(0.715, 0.905, '3. MIL → SIL → PIL: same alarm', fontsize=10.5, fontweight='bold', color=INK)
+fig.text(0.735, 0.05, f'44/44 PC (SIL) and {n}/{n} board (PIL) replays\nraise every alarm at the same step; green: FPU', fontsize=7.5, color=INK)
 
 os.makedirs(os.path.join(ICI, 'figures_pil'), exist_ok=True)
 fig.savefig(os.path.join(ICI, 'figures_pil', 'graphical_abstract.pdf'))

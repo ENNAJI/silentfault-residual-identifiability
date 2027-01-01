@@ -1,0 +1,18 @@
+{
+  "title": "Physical residual identifiability of a listen-only digital twin for silent-fault detection in fixed-wing UAV avionics: code and data",
+  "upload_type": "software",
+  "description": "Simulator, campaign scripts, raw results (MIL campaigns T1, T2, I1, I2, D1-D6), software- and processor-in-the-loop replay of the single-precision twin on FIT IoT-LAB microcontrollers, and figure scripts of the article submitted to Aerospace Science and Technology.",
+  "creators": [
+    {"name": "Ennaji, Mohamed", "affiliation": "DELTA, ENSAM, Hassan II University, Casablanca, Morocco"},
+    {"name": "Marzouk, Firdaous", "affiliation": "DELTA, ENSAM, Hassan II University, Casablanca, Morocco"},
+    {"name": "Badri, Abdelmajid", "affiliation": "EEA&TI, FSTM, Hassan II University, Mohammedia, Morocco"},
+    {"name": "Abouzoul, Walid", "affiliation": "FEMTO-ST Institute, UTBM, CNRS, Marie & Louis Pasteur University, Belfort, France"},
+    {"name": "Badia, Mohamed", "affiliation": "DELTA, ENSAM, Hassan II University, Casablanca, Morocco"},
+    {"name": "Merroun, Ossama", "affiliation": "DELTA, ENSAM, Hassan II University, Casablanca, Morocco"},
+    {"name": "Sakim, Anass", "affiliation": "DELTA, ENSAM, Hassan II University, Casablanca, Morocco"},
+    {"name": "Sobhi, Said", "affiliation": "DELTA, ENSAM, Hassan II University, Casablanca, Morocco"}
+  ],
+  "keywords": ["model-based fault diagnosis", "residual identifiability", "fixed-wing UAV", "digital twin", "software-in-the-loop", "processor-in-the-loop"],
+  "license": "MIT",
+  "access_right": "open"
+}
