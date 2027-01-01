@@ -23,6 +23,7 @@ repository-code: "https://github.com/ENNAJI/silentfault-residual-identifiability
 license: MIT
 date-released: "2027-01-01"
 version: "1.0.0"
+doi: "10.5281/zenodo.25866547"
 preferred-citation:
   type: article
   title: "Physical residual identifiability of a listen-only digital twin for silent-fault detection in fixed-wing UAV avionics"

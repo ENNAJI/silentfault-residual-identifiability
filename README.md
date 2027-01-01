@@ -1,5 +1,7 @@
 # Physical residual identifiability of a listen-only digital twin for silent-fault detection in fixed-wing UAV avionics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866546.svg)](https://doi.org/10.5281/zenodo.25866546)
+
 Code, raw results and figures of the article
 
 > Mohamed Ennaji, Firdaous Marzouk, Abdelmajid Badri, Walid Abouzoul, Mohamed Badia, Ossama Merroun, Anass Sakim, Said Sobhi,
@@ -41,7 +43,7 @@ Code: MIT (`LICENSE`). Results, data and figures: CC BY 4.0 (`LICENSE-data`).
 
 ## Citation
 
-See `CITATION.cff`. An archived version with a DOI is kept on Zenodo (see the badge of the latest release). Please cite the article once published.
+See `CITATION.cff`. Archived on Zenodo: version 1.0.0, https://doi.org/10.5281/zenodo.25866547 (all versions: https://doi.org/10.5281/zenodo.25866546). Please cite the article once published.
 
 ## Contact
 
